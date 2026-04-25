@@ -1,1 +1,4 @@
 Hello, world!
+こんにちは、世界！
+My name is Rio
+私の名前はリオです
